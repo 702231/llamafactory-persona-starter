@@ -1,0 +1,6 @@
+﻿*.safetensors
+*.gguf
+*.bin
+*.pt
+__pycache__/
+*.log

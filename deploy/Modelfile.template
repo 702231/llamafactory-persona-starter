@@ -1,0 +1,13 @@
+# 用法：把 {GGUF_PATH} 换成你的 gguf 绝对路径，{SYSTEM_BODY} 换成人设卡正文
+# 然后 ollama create <名字> -f 这个文件
+FROM {GGUF_PATH}
+
+PARAMETER temperature 0.85
+PARAMETER top_p 0.92
+PARAMETER repeat_penalty 1.15
+PARAMETER num_ctx 8192
+
+SYSTEM """{SYSTEM_BODY}"""
+
+TEMPLATE """{{ .Prompt }}
+{{ .Response }}"""

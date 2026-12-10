@@ -1,0 +1,9 @@
+{
+  "my-persona": {
+    "file_name": "demo-sft.jsonl",
+    "columns": {
+      "prompt": "human",
+      "response": "gpt"
+    }
+  }
+}
